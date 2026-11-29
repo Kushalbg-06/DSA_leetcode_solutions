@@ -25,3 +25,5 @@ class Solution {
             return st.empty();
         }
     };
+#time complexity:O(n);
+#space complexity:O(n);
