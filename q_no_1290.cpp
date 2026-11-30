@@ -12,4 +12,5 @@ class Solution {
             return result;
         }
     };
-    
+#time complexity:O(n)
+#space complexity:O(n)
