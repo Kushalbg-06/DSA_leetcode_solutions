@@ -39,3 +39,5 @@ class Solution {
             return sum;
         }
     };
+//time complexity:O(n)
+//space complexity:O(1)
